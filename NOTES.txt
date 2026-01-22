@@ -1,0 +1,21 @@
+sabse phle react app bnao
+fir redux toolkit install karo 
+    using 
+    "npm install @reduxjs/toolkit react-redux"
+fir ek store bnao (yah pe hlog ne phle redux ka folder bnake fir uske andr store bnaya hai )
+store ko configure karo
+    for ex:
+    export const store = configureStore({
+    reducer: {
+        counter:counterReducer
+    }
+    })
+fir provider ko use krke App ko wrap kro main.js me
+for centralized data distribution   
+
+ab is andr sare reducers rakhnge that's it 
+ab hme features bnane the 
+    using createSlice method
+    jiske andr name hoga, initialState hogi, or hoge reducers jo ki actions ko perform krnge
+useSelector
+dispatch
